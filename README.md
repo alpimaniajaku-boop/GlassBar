@@ -1,21 +1,27 @@
 # GlassBar
 
-Eine Taskleiste im Liquid-Glass-Design mit Dynamic Island für Windows 10 und 11. Kostenlos.
+A free Liquid Glass taskbar with a Dynamic Island for Windows 10 and 11.
 
-## Installieren
+## Features
 
-1. Unter [Releases](../../releases/latest) die Datei `GlassBar-Setup-….exe` laden und starten.
-2. Windows zeigt eventuell „Der Computer wurde durch Windows geschützt“, weil das Programm nicht signiert ist.
-3. Neue Versionen installiert GlassBar ab 0.7.1 von selbst beim Beenden.
+- Liquid Glass taskbar with folders, icons that grow under the mouse and auto-hide
+- Dynamic Island with music, clipboard history, notifications and quick settings
+- Start menu you can sort, with folders and your games
+- Widgets, live wallpapers and your own styles
+- Voice assistant with an AI that runs on your own PC
 
-GlassBar beenden: **Strg + Alt + Shift + Q**. Die normale Windows-Taskleiste kommt dann sofort zurück.
+The app is available in English and German.
 
-## Datenschutz
+## Install
 
-- Kein Konto, keine Werbung, keine Statistik.
-- Die KI für den Sprachassistenten läuft auf dem eigenen PC. Aufnahmen werden nicht gespeichert.
-- Welche Daten auf dem PC bleiben und was ins Internet geht, steht beim ersten Start und unter Einstellungen → Allgemein → Datenschutz.
+1. Download `GlassBar-Setup-….exe` from [Releases](../../releases/latest) and run it.
+2. Windows may show "Windows protected your PC" because the app is not signed. Click **More info**, then **Run anyway**.
+3. New versions are downloaded automatically. GlassBar tells you when one is ready.
 
----
+To quit GlassBar, press **Ctrl + Alt + Shift + Q**. The normal Windows taskbar comes back right away.
 
-A free Liquid Glass taskbar with a Dynamic Island for Windows 10 and 11. Download the setup from [Releases](../../releases/latest).
+## Privacy
+
+- No account, no ads, no statistics.
+- The voice assistant's AI runs on your PC. Recordings are not stored.
+- What stays on your PC and what goes online is shown on the first start and under Settings → General → Privacy.
