@@ -14,7 +14,7 @@ The app is available in English and German.
 
 ## Install
 
-1. Download `GlassBar-Setup-….exe` from [Releases](../../releases/latest) and run it.
+1. Download the **GlassBar Setup** file from the [latest release](../../releases/latest) and run it.
 2. Windows may show "Windows protected your PC" because the app is not signed. Click **More info**, then **Run anyway**.
 3. New versions are downloaded automatically. GlassBar tells you when one is ready.
 
